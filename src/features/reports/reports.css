@@ -1,0 +1,72 @@
+.report-container {
+  padding-top: 14px;
+}
+
+.report-top {
+  margin-bottom: 12px;
+}
+
+.report-loading {
+  min-height: 320px;
+  align-items: center;
+}
+
+.report-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.report-metric-card .ant-typography {
+  margin: 0;
+}
+
+.report-metric-card .metric-value.ant-typography {
+  margin: 6px 0 12px;
+  color: var(--dark-accent-color);
+}
+
+.sales-report-title.ant-typography {
+  margin: 0 0 12px !important;
+}
+
+.sales-chart-wrap {
+  height: 360px;
+  border: 1px solid #eaecf0;
+  border-radius: 8px;
+  padding: 14px 16px 8px;
+  background: #ffffff;
+}
+
+.shopping-list-page.theme-dark .report-container .ant-btn-text {
+  color: #98a2b3;
+}
+
+.shopping-list-page.theme-dark .report-metric-card {
+  background: var(--dark-primary-background-color);
+  border-color: var(--dark-primary-border-color);
+}
+
+.shopping-list-page.theme-dark .report-metric-card .ant-typography {
+  color: var(--dark-primary-text-color);
+}
+
+.shopping-list-page.theme-dark .report-metric-card .metric-value.ant-typography {
+  color: var(--dark-accent-color);
+}
+
+.shopping-list-page.theme-dark .sales-report-title.ant-typography {
+  color: var(--dark-primary-text-color);
+}
+
+.shopping-list-page.theme-dark .sales-chart-wrap {
+  background: var(--dark-primary-background-color);
+  border-color: var(--dark-primary-border-color);
+}
+
+@media (max-width: 1100px) {
+  .report-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

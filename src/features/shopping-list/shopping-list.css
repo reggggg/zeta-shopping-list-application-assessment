@@ -1,0 +1,229 @@
+.top-bar {
+  background: #202020;
+  border-bottom: 1px solid #21252e;
+  padding: 10px 20px;
+}
+
+.content-width {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.brand-text {
+  color: #fff !important;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.brand-link {
+  text-decoration: none;
+}
+
+.dark-mode-text {
+  color: #fff !important;
+}
+
+.top-bar .ant-switch {
+  background: #e2e2e225 !important;
+}
+
+.top-bar .ant-switch.ant-switch-checked {
+  background: #1677FF !important;
+}
+
+.shopping-list-content {
+  padding: 0 20px 20px;
+}
+
+.page-toolbar {
+  padding-top: 14px;
+}
+
+.page-title.ant-typography {
+  margin: 0 !important;
+  font-weight: 500;
+}
+
+.toolbar-cart-icon {
+  font-size: 28px;
+}
+
+.page-divider {
+  margin: 10px 0 16px !important;
+}
+
+.row-card {
+  margin-bottom: 16px;
+}
+
+.add-item-row {
+  width: 100%;
+}
+
+.field {
+  flex: 1 1 170px;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field.item-name {
+  flex: 2 1 240px;
+}
+
+.field.number-field {
+  flex: 0.8 1 130px;
+}
+
+.field.date-field {
+  flex: 1 1 160px;
+}
+
+.field .ant-input,
+.field .ant-select,
+.field .ant-select-selector,
+.field .ant-input-number {
+  width: 100%;
+}
+
+.price-input {
+  flex: 1;
+}
+
+.currency-select {
+  width: 60px !important;
+}
+
+.field-label.ant-typography {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #667085;
+}
+
+.field-error.ant-typography {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  min-height: 16px;
+  color: #ff4d4f;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.add-btn {
+  min-width: 110px;
+  height: 32px;
+  margin-bottom: 20px;
+}
+
+.shopping-list-page.theme-dark .field-label.ant-typography {
+  color: var(--dark-primary-text-color);
+}
+
+.shopping-list-page.theme-dark .ant-select,
+.shopping-list-page.theme-dark .ant-input-affix-wrapper,
+.shopping-list-page.theme-dark .add-item-row .ant-input,
+.shopping-list-page.theme-dark .add-item-row .ant-input-number,
+.shopping-list-page.theme-dark .add-item-row .ant-input-number-input,
+.shopping-list-page.theme-dark .add-item-row .ant-picker {
+  background: var(--dark-primary-background-color);
+  border-color: var(--dark-primary-border-color);
+  color: var(--dark-primary-text-color);
+}
+
+.shopping-list-page.theme-dark .ant-select-disabled {
+  opacity: 0.5;
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-input:hover,
+.shopping-list-page.theme-dark .add-item-row .ant-input:focus,
+.shopping-list-page.theme-dark .add-item-row .ant-input-focused,
+.shopping-list-page.theme-dark .add-item-row .ant-input-number:hover,
+.shopping-list-page.theme-dark .add-item-row .ant-input-number-focused,
+.shopping-list-page.theme-dark .add-item-row .ant-picker:hover,
+.shopping-list-page.theme-dark .add-item-row .ant-picker-focused,
+.shopping-list-page.theme-dark .add-item-row .ant-select:hover .ant-select-selector,
+.shopping-list-page.theme-dark .add-item-row .ant-select-focused .ant-select-selector,
+.shopping-list-page.theme-dark .add-item-row .ant-select-open .ant-select-selector {
+  border-color: var(--dark-primary-border-color);
+  box-shadow: none;
+  outline: none;
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-input::placeholder,
+.shopping-list-page.theme-dark .add-item-row .ant-input-number-input::placeholder {
+  color: var(--dark-placeholder-color);
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-select-selection-placeholder,
+.shopping-list-page.theme-dark .add-item-row .ant-picker-input > input::placeholder {
+  color: var(--dark-placeholder-color);
+}
+
+.shopping-list-page.theme-light .add-item-row .ant-select-selection-item,
+.shopping-list-page.theme-light .add-item-row .ant-select-selection-search-input {
+  color: #000000;
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-select-selection-item,
+.shopping-list-page.theme-dark .add-item-row .ant-picker-input > input,
+.shopping-list-page.theme-dark .add-item-row .ant-picker-suffix,
+.shopping-list-page.theme-dark .add-item-row .ant-select-arrow {
+  color: var(--dark-placeholder-color);
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-input-number-handler-wrap {
+  background: var(--dark-primary-background-color);
+  border-inline-start-color: var(--dark-primary-border-color);
+}
+
+.shopping-list-page.theme-dark .add-item-row .ant-input-number-handler {
+  border-block-end-color: var(--dark-primary-border-color);
+}
+
+.filter-bar {
+  margin-bottom: 8px;
+}
+
+.items-count.ant-typography {
+  margin: 0 !important;
+  font-weight: 500;
+}
+
+.filter-select {
+  width: 180px;
+}
+
+.search-input {
+  width: 180px;
+}
+
+.table-wrap .ant-table-wrapper {
+  background: transparent;
+}
+
+.table-wrap .ant-table-thead > tr > th {
+  font-weight: 600;
+}
+
+.new-tag.ant-tag {
+  margin-inline-start: 8px;
+  font-size: 11px;
+}
+
+@media (max-width: 1100px) {
+  .filter-select,
+  .search-input,
+  .field,
+  .field.item-name,
+  .field.number-field,
+  .field.date-field {
+    width: 100%;
+  }
+}
